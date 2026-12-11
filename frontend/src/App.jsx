@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API_URL = "http://localhost:3000/api/students";
+const API_URL = "https://student-management-system-2kjf.onrender.com/api/students";
 
 function App() {
   const [students, setStudents] = useState([]);
